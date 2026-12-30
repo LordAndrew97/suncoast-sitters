@@ -19,6 +19,7 @@
   ],
   "vars": {
     "APP_ENV": "production",
+    "SAMPLE_MODE": "on",
     "APP_ORIGIN": "https://suncoast-sitters.humads.workers.dev"
   },
   "observability": {

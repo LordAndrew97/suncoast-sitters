@@ -31,7 +31,7 @@ window.CONFIG = {
     name: "Suncoast Sitters",
 
     // Your registered company name. Appears in the footer copyright line only.
-    legalName: "Suncoast Sitters LLC",                       // ← FILL THIS IN
+    legalName: "Suncoast Sitters",                       // ← FILL THIS IN
 
     // The line under the faces on the homepage. This is your single most
     // important sentence. Keep it short and keep it a promise.
@@ -208,7 +208,7 @@ window.CONFIG = {
      anything. Test it properly before you announce the site.
      --------------------------------------------------------------------- */
   forms: {
-    provider: "platform",                                    // Built-in Worker/D1 contact handling
+    sample: true, provider: "platform",                                    // Built-in Worker/D1 contact handling
     accessKey: "",                                           // ← FILL THIS IN if using web3forms
     endpoint: ""                                             // ← FILL THIS IN if using formspree
   },

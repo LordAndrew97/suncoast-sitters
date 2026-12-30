@@ -5,6 +5,7 @@ interface __BaseEnv_Env {
 	DB: D1Database;
 	ASSETS: Fetcher;
 	APP_ENV: "production";
+	SAMPLE_MODE: string;
 	APP_ORIGIN: "https://suncoast-sitters.humads.workers.dev";
 }
 declare namespace Cloudflare {

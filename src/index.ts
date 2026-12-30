@@ -48,6 +48,12 @@ app.use("/api/*", async (c, next) => {
   return next();
 });
 
+// Design sample: no accounts, requests or messages are accepted. Remove SAMPLE_MODE in wrangler.jsonc to reactivate the platform.
+app.use("/api/*", async (c, next) => {
+  if (String(c.env.SAMPLE_MODE) === "on" && !["GET", "HEAD", "OPTIONS"].includes(c.req.method)) return c.json({ error: "This is a design sample by HUMA Digital Studio. Nothing was sent or saved." }, 403);
+  await next();
+});
+
 app.get("/api/health", (c) => c.json({ ok: true, service: "suncoast-sitters", time: now() }));
 
 app.post("/api/public/contact",async(c)=>{
