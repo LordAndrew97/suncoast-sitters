@@ -279,3 +279,8 @@ footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
 .portrait--av.t1{--av-ground:#C3CFCF;--av-main:#1B2A2E;--av-accent:#DE9426;--av-line:#1B2A2E}
 .portrait--av.t2{--av-ground:#EDE7DB;--av-main:#1D5A67;--av-accent:#B8712A;--av-line:#1B2A2E}
 .portrait--av.t3{--av-ground:#C7D0C6;--av-main:#2A3D42;--av-accent:#2A7686;--av-line:#1B2A2E}
+
+/* Design sample notice */
+.samplenote{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.2);color:#fff;font-size:1rem;line-height:1.5;max-width:46rem}
+.samplenote a{color:inherit;text-decoration:underline}
+.sampleresult{margin-top:1rem;font-weight:600}

@@ -417,6 +417,8 @@
   /* Sends to whichever provider is configured. Resolves true if it went out. */
   function send(data) {
     var cfg = C.forms || {};
+    // Design sample: nothing leaves the browser
+    if (cfg.sample) return Promise.resolve("sample");
     if (cfg.provider === "platform") {
       if (data._subject === "New message from the website") {
         return fetch("/api/public/contact", {
@@ -460,7 +462,11 @@
       if (btn) { btn.disabled = true; btn.textContent = "Sending\u2026"; }
       send(collect(form, subject)).then(function (sent) {
         if (btn) { btn.disabled = false; btn.textContent = label; }
-        if (sent) onDone(form);
+        if (sent === "sample") {
+          var n = $(".sampleresult", form) || form.appendChild(document.createElement("p"));
+          n.className = "sampleresult"; n.setAttribute("role", "status");
+          n.textContent = "This is a design sample by HUMA Digital Studio. Nothing was sent or saved.";
+        } else if (sent) onDone(form);
       });
     });
   }
